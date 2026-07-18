@@ -1,0 +1,10 @@
+# Arduino IDE / CLI build output
+build/
+*.elf
+*.hex
+*.bin
+
+# Editor and OS metadata
+.DS_Store
+.idea/
+.vscode/
